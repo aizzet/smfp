@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Papers &amp; talks – Adrien Izzet</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav">
+        <div class="logo"><a href="index.html" style="color:inherit;text-decoration:none;">ADRIEN&nbsp;IZZET</a></div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="research.html">Research</a>
+          <a href="papers-talks.html" class="active">Papers &amp; talks</a>
+          <a href="coding-tips.html">Coding tips</a>
+          <a href="cv.html">CV</a>
+          <a href="people.html">People</a>
+          <a href="open-positions.html">Open positions</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1 class="page-title">Papers &amp; talks</h1>
+      <p class="page-subtitle">Publications, preprints, and selected presentations.</p>
+
+      <div class="section">
+        <h2>Publications</h2>
+        <ul class="clean-list">
+          <li>
+            Author A, <strong>Adrien Izzet</strong>, Author C.  
+            “Title of your paper.” <em>Journal / Conference</em>, year.
+            <a href="#">PDF</a> · <a href="#">arXiv</a> · <a href="#">BibTeX</a>
+          </li>
+          <li>…</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Preprints</h2>
+        <ul class="clean-list">
+          <li>List your ongoing or submitted work here.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Talks</h2>
+        <ul class="clean-list">
+          <li>
+            “Talk title”, Event / Seminar name, Place, Year.  
+            <a href="#">Slides</a> · <a href="#">Video</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="site-footer-inner">
+        <div>© <span id="year"></span> Adrien Izzet</div>
+        <div>Papers &amp; talks</div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CV – Adrien Izzet</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav">
+        <div class="logo"><a href="index.html" style="color:inherit;text-decoration:none;">ADRIEN&nbsp;IZZET</a></div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="research.html">Research</a>
+          <a href="papers-talks.html">Papers &amp; talks</a>
+          <a href="coding-tips.html">Coding tips</a>
+          <a href="cv.html" class="active">CV</a>
+          <a href="people.html">People</a>
+          <a href="open-positions.html">Open positions</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1 class="page-title">Curriculum vitae</h1>
+      <p class="page-subtitle">A brief overview of my background.</p>
+
+      <div class="section">
+        <h2>Download</h2>
+        <p>
+          <a href="cv.pdf" target="_blank">Download my CV (PDF)</a>
+          <!-- Put your actual CV file in the same folder and name it cv.pdf -->
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Positions</h2>
+        <ul class="clean-list">
+          <li><strong>Year–Year</strong> – Job title, Institution / Company, City.</li>
+          <li><strong>Year–Year</strong> – Previous position.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Education</h2>
+        <ul class="clean-list">
+          <li><strong>Year–Year</strong> – Degree, Institution.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Selected skills</h2>
+        <p>
+          Editing, motion design, graphic design, creative coding, etc.
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="site-footer-inner">
+        <div>© <span id="year"></span> Adrien Izzet</div>
+        <div>Curriculum vitae</div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
